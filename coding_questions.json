@@ -1,0 +1,5 @@
+[
+  {"question": "What does HTML stand for?", "answer": "Hyper Text Markup Language"},
+  {"question": "In Python, what keyword is used to define a function?", "answer": "def"},
+  {"question": "Which data structure uses FIFO?", "answer": "Queue"}
+]
